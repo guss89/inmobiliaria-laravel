@@ -1,0 +1,5 @@
+[
+	{ "concepto": "Terreno", 		"icono": "bi-tree" },
+	{ "concepto": "Casa", 			"icono": "bi-house-door" },
+	{ "concepto": "Departamento", 	"icono": "bi-building" }
+]

@@ -1,0 +1,45 @@
+[
+	{
+		"acronimo": "HECSAN",
+		"nombre": "HECSAN - Programa de apoyo y construcción a la vivienda",
+		"nosotros": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum non erat augue. Vivamus in magna eget augue hendrerit vehicula. Donec rutrum dignissim feugiat. Nam non ornare risus. Quisque tincidunt augue est, in ornare tortor vehicula in. Donec pulvinar pellentesque justo eget tempus. Nullam ut ante laoreet, laoreet ipsum vel, pellentesque magna. Morbi non maximus massa. Sed risus risus, interdum quis odio ac, sodales luctus leo. Fusce id tempor diam. Nunc pellentesque diam lorem, et dapibus purus pellentesque a. Cras pharetra urna vitae eleifend lobortis. Phasellus ut gravida turpis. Nunc posuere elit sed massa tempus, sit amet pretium ante sagittis. Maecenas viverra bibendum ultricies. Duis eu ligula quis nibh aliquam viverra in at velit. Aenean vel eleifend augue. Vestibulum non sapien faucibus, hendrerit quam ac, sollicitudin magna.",
+		"mision": "Nulla sodales metus ut cursus aliquam. In hac habitasse platea dictumst. Suspendisse ut mauris tortor. Praesent aliquet maximus sodales. Curabitur non ante laoreet, luctus enim lacinia, auctor ligula. Maecenas consequat ultricies nulla, ut euismod ligula interdum sed. Nullam ac felis pulvinar, varius ex ut, egestas ipsum. Cras finibus velit non lacus blandit, a dapibus tellus blandit. Vestibulum hendrerit, erat nec aliquam iaculis, risus nunc congue purus, ut imperdiet risus lectus a nisl. Pellentesque posuere libero non arcu luctus, sed varius neque fringilla.",
+		"vision": "Maecenas placerat erat ut purus vestibulum venenatis. Aenean ullamcorper enim et nibh maximus laoreet. Sed interdum rhoncus iaculis. Aliquam erat volutpat. Donec eu neque in mi mattis laoreet vitae sed magna. Nulla commodo urna nisl, in iaculis est rutrum sit amet. Etiam laoreet, lacus quis consectetur varius, orci orci aliquam massa, lobortis pellentesque lorem tortor at dolor. Cras quis mollis orci. Nullam vitae placerat diam. Morbi consectetur tempor turpis, non semper eros rutrum non. Phasellus molestie eu magna et varius. Nulla ut risus erat. Sed feugiat pretium augue, nec volutpat magna pharetra eleifend.",
+		"contactos": {
+			"0": {
+					"tipo": "Página Web",
+					"contacto": "hecsan.mx",
+					"url": "https://www.hecsan.mx"
+				},
+			"1": {
+					"tipo": "Correo",
+					"contacto": "contacto@hecsan.mx"
+				},
+			"2": {
+					"tipo": "WhatsApp",
+					"contacto": "951 517 1410"
+				},
+			"3": {
+					"tipo": "WhatsApp",
+					"contacto": "951 587 8854"
+				},
+			"4": {
+					"tipo": "Facebook",
+					"contacto": "Programa de Apoyo a la Vivienda",
+					"url": "https://www.facebook.com/hecsanmx"
+				}
+		},
+		"usuarios": {
+			"0": {
+					"role": "superadmin",
+					"username": "VALERIA.RAMIREZ",
+					"password": "$2a$12$WtYVDl0GVaTcZcIJjXef8e87oby.MLg4HNH0wiIjjI/XzfwbC4pty"
+				},
+            "1": {
+                "role": "superadmin",
+                "username": "GUSTAVO.CANSECO",
+                "password": "$2a$12$0s9Z3l925UXFNNN5IxlCAecdFTYZF7B1kScgpYP2Qjhm0meX7me2a"
+            }
+		}
+	}
+]

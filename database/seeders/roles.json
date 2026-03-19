@@ -1,0 +1,33 @@
+[
+	{
+		"name": "superadmin",
+		"permisos": {
+			"0": { "name": "ver_inmobiliaria" },
+			"1": { "name": "capturar_inmobiliaria" },
+			"2": { "name": "ver_propiedad" },
+			"3": { "name": "capturar_propiedad" },
+			"4": { "name": "ver_catalogos" },
+			"5": { "name": "capturar_catalogos" },
+			"6": { "name": "ver_usuarios" },
+			"7": { "name": "capturar_usuarios" }
+		}
+	},
+	{
+		"name": "administrador",
+		"permisos": {
+			"0": { "name": "ver_inmobiliaria" },
+			"1": { "name": "capturar_inmobiliaria" },
+			"2": { "name": "ver_propiedad" },
+			"3": { "name": "capturar_propiedad" },
+			"4": { "name": "ver_catalogos" },
+			"5": { "name": "capturar_catalogos" }
+		}
+	},
+	{
+		"name": "supervisor",
+		"permisos": {
+			"0": { "name": "ver_propiedad" },
+			"1": { "name": "ver_catalogos" }
+		}
+	}
+]

@@ -1,0 +1,7 @@
+[
+	{ "concepto": "Telefono", 	"tipo":"2", "icono": "bi-telephone" },
+	{ "concepto": "Correo", 	"tipo":"2", "icono": "bi-envelope" },
+	{ "concepto": "WhatsApp", 	"tipo":"2", "icono": "bi-whatsapp" },
+	{ "concepto": "Página Web", "tipo":"1", "icono": "bi-globe2" },
+	{ "concepto": "Facebook", 	"tipo":"1", "icono": "bi-facebook" }
+]

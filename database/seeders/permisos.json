@@ -1,0 +1,10 @@
+[
+	{ "name": "ver_inmobiliaria" },
+	{ "name": "capturar_inmobiliaria" },
+	{ "name": "ver_propiedad" },
+	{ "name": "capturar_propiedad" },
+	{ "name": "ver_catalogos" },
+	{ "name": "capturar_catalogos" },
+	{ "name": "ver_usuarios" },
+	{ "name": "capturar_usuarios" }
+]

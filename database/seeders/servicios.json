@@ -1,0 +1,5 @@
+[
+	{ "concepto": "Luz", "icono": "bi-plugin" },
+	{ "concepto": "Agua", "icono": "bi-droplet-fill" },
+	{ "concepto": "Drenaje", "icono": "bi-water" }
+]
