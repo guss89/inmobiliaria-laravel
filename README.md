@@ -1,66 +1,90 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+🚀 Inmobiliaria Web Application
+📌 Descripción
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+Aplicación web desarrollada con Laravel que implementa renderizado de vistas con Blade y estilos modernos utilizando Tailwind CSS y Bootstrap.
+El proyecto fue desarrollado en un entorno local con Laragon, enfocado en ofrecer una estructura clara y funcional para aplicaciones web dinámicas.
 
-## About Laravel
+🧰 Tecnologías utilizadas
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+PHP
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+Laravel
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+Blade (Motor de plantillas)
 
-## Learning Laravel
+Tailwind CSS
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
+Bootstrap
 
-You may also try the [Laravel Bootcamp](https://bootcamp.laravel.com), where you will be guided through building a modern Laravel application from scratch.
+MySQL
 
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains over 2000 video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+Laragon (entorno de desarrollo)
 
-## Laravel Sponsors
+🔗 Características
 
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the Laravel [Patreon page](https://patreon.com/taylorotwell).
+📄 Renderizado de vistas con Blade
 
-### Premium Partners
+🎨 Estilizado con Tailwind y Bootstrap
 
-- **[Vehikl](https://vehikl.com/)**
-- **[Tighten Co.](https://tighten.co)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Cubet Techno Labs](https://cubettech.com)**
-- **[Cyber-Duck](https://cyber-duck.co.uk)**
-- **[Many](https://www.many.co.uk)**
-- **[Webdock, Fast VPS Hosting](https://www.webdock.io/en)**
-- **[DevSquad](https://devsquad.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel/)**
-- **[OP.GG](https://op.gg)**
-- **[WebReinvent](https://webreinvent.com/?utm_source=laravel&utm_medium=github&utm_campaign=patreon-sponsors)**
-- **[Lendio](https://lendio.com)**
+📡 Arquitectura MVC (Model - View - Controller)
 
-## Contributing
+🧩 Componentes reutilizables en vistas
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+⚡ Entorno de desarrollo rápido con Laragon
 
-## Code of Conduct
+📦 Estructura del proyecto
+app/
+ ├── Http/Controllers   # Controladores
+ ├── Models             # Modelos
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+resources/
+ ├── views/             # Vistas Blade
 
-## Security Vulnerabilities
+routes/
+ ├── web.php            # Rutas web
+⚙️ Configuración del proyecto
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+Clonar repositorio:
 
-## License
+git clone https://github.com/TU_USUARIO/laravel-app.git
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+Entrar al proyecto:
+
+cd laravel-app
+
+Instalar dependencias:
+
+composer install
+npm install
+
+Crear archivo de entorno:
+
+cp .env.example .env
+
+Generar clave de la aplicación:
+
+php artisan key:generate
+
+Configurar base de datos en .env
+
+Ejecutar migraciones:
+
+php artisan migrate
+
+Ejecutar el servidor:
+
+php artisan serve
+
+Compilar assets:
+
+npm run dev
+🎨 Frontend
+
+El proyecto utiliza una combinación de:
+
+Tailwind CSS → para estilos utilitarios modernos
+
+Bootstrap → para componentes y layout
+
+Desarrollado por Gustavo De La Rosa
+Fullstack Developer (Laravel, Flutter, Spring Boot, FastAPI)
